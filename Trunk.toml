@@ -1,0 +1,11 @@
+[build]
+target = "index.html"
+dist = "dist"
+
+[watch]
+watch = ["src", "styles", "shared", "index.html", "Cargo.toml"]
+ignore = ["./src-tauri", "./target", "./dist"]
+
+[serve]
+port = 1420
+open = false
